@@ -1,0 +1,13 @@
+numpy
+pandas
+tqdm
+PyMuPDF
+pdfminer.six
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+requests
+streamlit
+python-dotenv
+groq
